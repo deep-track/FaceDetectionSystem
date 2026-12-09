@@ -13,7 +13,7 @@ colorama==0.4.6
 contourpy==1.4.0
 cycler==0.12.1
 detect-installer==0.2.1
-dnspython==2.9.0
+dnspython==2.9.2
 email-validator==2.3.0
 fastapi==0.146.0
 fastapi-cli==0.0.32
